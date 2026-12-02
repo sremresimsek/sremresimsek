@@ -2,11 +2,11 @@
 
 # Hi, I'm Yunus Emre 👋
 
-**Software Engineering Student · Python · Data Science · Machine Learning**
+**Software Engineering Student · Python · Machine Learning · Data Science**
 
-Fourth-year Software Engineering student at **Fırat University, Türkiye**.
+I'm a fourth-year Software Engineering student at **Fırat University, Türkiye**, focusing on **Machine Learning and Data Science**.
 
-I enjoy exploring messy datasets, understanding how data behaves, and turning analysis into reproducible Python workflows. My hands-on projects focus on **data cleaning, preprocessing, and exploratory data analysis**. I'm expanding these foundations through machine learning coursework and practical software development.
+My practical experience includes data preprocessing, exploratory data analysis, supervised learning, model evaluation, and serving models with FastAPI. I'm currently working on an ML-based test prioritization system for continuous integration (CI) as my graduation project.
 
 <a href="https://www.linkedin.com/in/sremresimsek/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:emresimsek.sr@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -36,7 +36,7 @@ I enjoy exploring messy datasets, understanding how data behaves, and turning an
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="44" height="44"/>
 </p>
 
-**Additional tools explored:** Seaborn · SQL fundamentals · XGBoost · LightGBM
+**Additional tools used in practice:** Seaborn · SQL fundamentals · XGBoost · LightGBM
 
 ---
 
@@ -44,18 +44,20 @@ I enjoy exploring messy datasets, understanding how data behaves, and turning an
 
 | Project | Focus |
 | --- | --- |
-| 🧹 [Feature Engineering & Cleaning](https://github.com/sremresimsek/feature-engineering-and-cleaning) | Cleaning messy Cafe Sales and Titanic datasets; missing values and data-type fixes. |
-| 🧩 [Data Preprocessing](https://github.com/sremresimsek/data_preprocessing) | Outliers, imputation, scaling, categorical encoding, and Google Play Store data exploration. |
-| 📊 [Exploratory Data Analysis](https://github.com/sremresimsek/exploratory-data-analysis) | MPG and Wine Quality datasets; distributions, correlations, and visual analysis. |
-| 🤖 [Machine Learning Studies](https://github.com/sremresimsek/machine-learning-studies) | Guided regression, classification, ensembles, model evaluation, and a locally tested FastAPI exercise. |
+| 🤖 [Machine Learning Studies](https://github.com/sremresimsek/machine-learning-studies) | 33 guided ML notebooks covering regression, classification, ensemble methods, model evaluation, and hyperparameter tuning. |
+| 💎 [Diamond Price Prediction](https://github.com/sremresimsek/machine-learning-studies/tree/main/mlops/deploy_1) | Local FastAPI REST API serving an SVR model with 9 input features. The guided exercise started with 53,940 diamond records and achieved a test R² of 0.942. |
+| 🧹 [Feature Engineering & Cleaning](https://github.com/sremresimsek/feature-engineering-and-cleaning) | Rule-based cleaning and validation of 20,003 raw cafe transaction records, plus missing-value analysis on Titanic data. |
+| 🧩 [Data Preprocessing](https://github.com/sremresimsek/data_preprocessing) | Imputation, outlier detection, scaling, categorical encoding, and analysis of 10,841 raw Google Play Store records. |
+| 📊 [Exploratory Data Analysis](https://github.com/sremresimsek/exploratory-data-analysis) | Statistical analysis and visualization of MPG and Wine Quality datasets. |
 
-These are learning-oriented projects with hands-on notebooks, not production systems.
+These repositories contain my hands-on learning exercises and course-based studies.
 
 ## 🔍 What I'm Exploring
 
-- Building reproducible preprocessing and machine learning pipelines
-- Evaluating models beyond accuracy, including data leakage and error analysis
-- Connecting Python models to simple APIs and applications
+- End-to-end machine learning pipelines
+- Feature engineering and data leakage prevention
+- Model evaluation and model serving
+- Deep Learning, NLP, and Large Language Models (LLMs)
 
 ---
 
